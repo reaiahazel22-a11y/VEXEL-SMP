@@ -1,0 +1,48 @@
+⚔️ VexelCore
+
+The Ultimate PvP Experience for Vexel SMP
+
+VexelCore is a custom Minecraft PvP plugin built to deliver a competitive, skill-based combat experience. It combines unique combat classes, custom abilities, player progression, killstreaks, bounties, ranked duels, and more into one integrated system.
+
+✨ Features
+
+| Feature | Description |
+|---|---|
+| ⚔️ Combat Classes | Different classes with unique playstyles |
+| 🔥 Custom Abilities | Special combat abilities |
+| 📈 Combat Progression | Earn XP and improve your profile |
+| 🏆 Killstreaks | Build consecutive kill streaks |
+| 💰 Bounty System | Place rewards on other players |
+| 🥊 Ranked Duels | Compete and climb the rankings |
+| 📊 Leaderboards | See the server's top fighters |
+| 🎯 PvP Events | Participate in competitive events |
+| 🪙 Vexel Coins | Earn rewards through gameplay |
+
+📦 Installation
+
+1. Download the latest VexelCore release.
+2. Stop your Minecraft server.
+3. Place `VexelCore.jar` inside your server's `plugins` folder.
+4. Start your server.
+5. Configure the plugin using its generated configuration files.
+
+🎮 Commands
+
+| Command | Description |
+|---|---|
+| `/vexel profile` | View your combat profile |
+| `/vexel bounty` | Manage player bounties |
+| `/vexel abilities` | View available abilities |
+| `/vexel shop` | Open the rewards shop |
+| `/vexel top` | View leaderboards |
+
+Note: Commands and features are subject to implementation and may change during development.*
+
+⚙️ Compatibility
+
+- Platform: Minecraft Paper
+- Language: Java
+- Server:** Vexel SMP
+- Plugin Type: PvP / Combat / Progression
+
+Exact Minecraft and Java requirements will be specified in the releases.
